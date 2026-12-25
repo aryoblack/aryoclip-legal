@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aryoblack.github.io/aryoclip-legal/sitemap.xml
